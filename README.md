@@ -13,12 +13,12 @@
 
 ---
 
-### `> executive_summary`
+### `> Executive_Summary`
 Ingeniero de Sistemas enfocado en **analítica de datos**, **automatización de procesos** y **desarrollo de soluciones empresariales**. Me gusta convertir hojas de cálculo complejas y flujos manuales en tableros claros, bases de datos ordenadas y herramientas que ahorran horas de trabajo.
 
 ---
 
-### `> kpi_current_focus`
+### `> KPI_Current_Focus`
 | Métrica / Área | Estado / Enfoque Actual |
 | :--- | :--- |
 | **BI & Datos** | Dashboards ejecutivos en **Power BI** (DAX, Power Query, Deneb / Vega-Lite) y **SQL Server** |
@@ -28,7 +28,7 @@ Ingeniero de Sistemas enfocado en **analítica de datos**, **automatización de 
 
 ---
 
-### `> tech_stack`
+### `> Tech_Stack`
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs,dotnet,python,sqlite,vscode,git,github&theme=dark" />
 </p>
@@ -41,7 +41,7 @@ Ingeniero de Sistemas enfocado en **analítica de datos**, **automatización de 
 
 ---
 
-### `> featured_projects`
+### `> Featured_Projects`
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
 | **`SistemaCleanArch`** | Solución .NET 10 con Clean Architecture (Domain, Application, Infrastructure, Api), CQRS con MediatR y SQLite/EF Core. | `C#` `.NET 10` `CQRS` |
@@ -51,7 +51,7 @@ Ingeniero de Sistemas enfocado en **analítica de datos**, **automatización de 
 
 ---
 
-### `> github_metrics`
+### `> Github_Metrics`
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=AndreS-Huaro&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AndreS-Huaro&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff" />
